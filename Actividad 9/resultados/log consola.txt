@@ -1,0 +1,180 @@
+PS C:\Users\Roberto.Cardenas\OneDrive - AUO Mobility Solutions Corporation\Documents\MCD> & 'C:\Users\Roberto.Cardenas\AppData\Local\Programs\Python\Python311\python.exe' '"c:/Users/Roberto.Cardenas/OneDrive - AUO Mobility Solutions Corporation/Documents/MCD/vision/Sesion 9/Actividad 9 ADAS.py"'
+PyTorch: 2.11.0+cpu SMP: 0.6.0 CPU: Intel64 Family 6 Model 181 Stepping 0, GenuineIntel
+
+Creando modelo: Unet
+Encoder: resnet18
+Pesos preentrenados: NO
+A_unet 1 {'epoch': 1, 'loss': 0.9387662043688407, 'val_miou': 0.2608942998286442}
+A_unet 2 {'epoch': 2, 'loss': 0.6710922607608972, 'val_miou': 0.31759084895704337}
+A_unet 3 {'epoch': 3, 'loss': 0.601970702003718, 'val_miou': 0.3438303049758254}
+A_unet 4 {'epoch': 4, 'loss': 0.544915473428669, 'val_miou': 0.4122184619939509}
+A_unet 5 {'epoch': 5, 'loss': 0.5200600226178805, 'val_miou': 0.3930246924067799}
+A_unet 6 {'epoch': 6, 'loss': 0.47545235309678785, 'val_miou': 0.4024024439706613}
+A_unet 7 {'epoch': 7, 'loss': 0.4588700705880365, 'val_miou': 0.3984374330341133}
+A_unet 8 {'epoch': 8, 'loss': 0.4276045368380378, 'val_miou': 0.3818068141623822}
+A_unet 9 {'epoch': 9, 'loss': 0.41698542960008417, 'val_miou': 0.4010015552090971}
+A_unet 10 {'epoch': 10, 'loss': 0.3828801074209915, 'val_miou': 0.41362767562973457}
+
+Creando modelo: UnetPlusPlus
+Encoder: resnet18
+Pesos preentrenados: NO
+A_unetpp 1 {'epoch': 1, 'loss': 0.901566754407389, 'val_miou': 0.1998120731363014}
+A_unetpp 2 {'epoch': 2, 'loss': 0.6456019334312356, 'val_miou': 0.19550084574211854}
+A_unetpp 3 {'epoch': 3, 'loss': 0.5922475604172949, 'val_miou': 0.3152505834068617}
+A_unetpp 4 {'epoch': 4, 'loss': 0.5361741042267074, 'val_miou': 0.1794340538216216}
+A_unetpp 5 {'epoch': 5, 'loss': 0.50268744642793, 'val_miou': 0.3765183282748594}
+A_unetpp 6 {'epoch': 6, 'loss': 0.45653321575728684, 'val_miou': 0.4013706845901168}
+A_unetpp 7 {'epoch': 7, 'loss': 0.4474041542337766, 'val_miou': 0.36341809072682424}
+A_unetpp 8 {'epoch': 8, 'loss': 0.4068860655259696, 'val_miou': 0.41836457977816743}
+A_unetpp 9 {'epoch': 9, 'loss': 0.39495827895094326, 'val_miou': 0.3911050963987685}
+A_unetpp 10 {'epoch': 10, 'loss': 0.37683801949836254, 'val_miou': 0.43724553058268945}
+
+Creando modelo: DeepLabV3Plus
+Encoder: resnet18
+Pesos preentrenados: NO
+Traceback (most recent call last):
+  File "c:\Users\Roberto.Cardenas\OneDrive - AUO Mobility Solutions Corporation\Documents\MCD\vision\Sesion 9\Actividad 9 ADAS.py", line 214, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "c:\Users\Roberto.Cardenas\OneDrive - AUO Mobility Solutions Corporation\Documents\MCD\vision\Sesion 9\Actividad 9 ADAS.py", line 184, in main
+    for a,e,t in configs:scores[t]=train_run(a,e,t)
+                                   ^^^^^^^^^^^^^^^^
+  File "c:\Users\Roberto.Cardenas\OneDrive - AUO Mobility Solutions Corporation\Documents\MCD\vision\Sesion 9\Actividad 9 ADAS.py", line 128, in train_run
+    opt.zero_grad(); logits=model(x); loss=loss_fn(logits,y,weights)
+                            ^^^^^^^^
+  File "C:\Users\Roberto.Cardenas\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Roberto.Cardenas\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Roberto.Cardenas\AppData\Local\Programs\Python\Python311\Lib\site-packages\segmentation_models_pytorch\base\model.py", line 71, in forward
+    decoder_output = self.decoder(features)
+                     ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Roberto.Cardenas\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Roberto.Cardenas\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Roberto.Cardenas\AppData\Local\Programs\Python\Python311\Lib\site-packages\segmentation_models_pytorch\decoders\deeplabv3\decoder.py", line 134, in forward
+    aspp_features = self.aspp(features[-1])
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Roberto.Cardenas\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Roberto.Cardenas\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Roberto.Cardenas\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "C:\Users\Roberto.Cardenas\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Roberto.Cardenas\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Roberto.Cardenas\AppData\Local\Programs\Python\Python311\Lib\site-packages\segmentation_models_pytorch\decoders\deeplabv3\decoder.py", line 228, in forward
+    res.append(conv(x))
+               ^^^^^^^
+  File "C:\Users\Roberto.Cardenas\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Roberto.Cardenas\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Roberto.Cardenas\AppData\Local\Programs\Python\Python311\Lib\site-packages\segmentation_models_pytorch\decoders\deeplabv3\decoder.py", line 186, in forward
+    x = mod(x)
+  File "C:\Users\Roberto.Cardenas\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Roberto.Cardenas\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Roberto.Cardenas\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\batchnorm.py", line 194, in forward
+    return F.batch_norm(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Roberto.Cardenas\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\functional.py", line 2841, in batch_norm
+    _verify_batch_size(input.size())
+  File "C:\Users\Roberto.Cardenas\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\functional.py", line 2806, in _verify_batch_size
+    raise ValueError(
+ValueError: Expected more than 1 value per channel when training, got input size torch.Size([1, 256, 1, 1])
+PS C:\Users\Roberto.Cardenas\OneDrive - AUO Mobility Solutions Corporation\Documents\MCD> & 'C:\Users\Roberto.Cardenas\AppData\Local\Programs\Python\Python311\python.exe' '"c:/Users/Roberto.Cardenas/OneDrive - AUO Mobility Solutions Corporation/Documents/MCD/vision/Sesion 9/Actividad 9 Perfil 3 ADAS.py"'
+PyTorch: 2.11.0+cpu SMP: 0.6.0 CPU: Intel64 Family 6 Model 181 Stepping 0, GenuineIntel
+
+Verificacion del dataset: C:\Users\Roberto.Cardenas\OneDrive - AUO Mobility Solutions Corporation\Documents\MCD\vision\Sesion 9\CamVid
+[OK] train : 367 archivos de imagen
+[OK] trainannot : 367 archivos de imagen
+[OK] val : 101 archivos de imagen
+[OK] valannot : 101 archivos de imagen
+[OK] test : 233 archivos de imagen
+[OK] testannot : 233 archivos de imagen
+AVISO: La configuracion guardada difiere de la actual.
+Los checkpoints anteriores podrian no ser comparables.
+Para entrenar desde cero, mueve o elimina resultados_actividad9.
+[REUTILIZADO] A_unet: entrenamiento completo guardado
+[REUTILIZADO] A_unetpp: entrenamiento completo guardado
+[ENTRENANDO] A_deeplab (DeepLabV3Plus, resnet18)
+Dataset train: 367 imagenes, 183 lotes, drop_last=True
+Dataset val: 101 imagenes, 51 lotes, drop_last=False
+A_deeplab 1 {'epoch': 1, 'loss': 0.7641482423237764, 'val_miou': 0.3424281512920768, 'epoch_minutes': 2.5201025633335425}
+A_deeplab 2 {'epoch': 2, 'loss': 0.5803570270212621, 'val_miou': 0.3153754897951241, 'epoch_minutes': 2.44689981166642}
+A_deeplab 3 {'epoch': 3, 'loss': 0.5092381382249093, 'val_miou': 0.38240170960255604, 'epoch_minutes': 2.430595523333371}
+A_deeplab 4 {'epoch': 4, 'loss': 0.4502716246849852, 'val_miou': 0.39612477598804224, 'epoch_minutes': 2.5489611916670887}
+A_deeplab 5 {'epoch': 5, 'loss': 0.4180930486468018, 'val_miou': 0.3590947436091841, 'epoch_minutes': 2.5551863766673097}
+A_deeplab 6 {'epoch': 6, 'loss': 0.39122369608592467, 'val_miou': 0.3985302512721166, 'epoch_minutes': 2.466429848332579}
+A_deeplab 7 {'epoch': 7, 'loss': 0.370869555678524, 'val_miou': 0.36721773156076554, 'epoch_minutes': 2.439878713332776}
+A_deeplab 8 {'epoch': 8, 'loss': 0.37650051957271136, 'val_miou': 0.4214818732354139, 'epoch_minutes': 2.4389313633340257}
+A_deeplab 9 {'epoch': 9, 'loss': 0.32491305722890657, 'val_miou': 0.43979962865433, 'epoch_minutes': 2.5006690816672443}
+A_deeplab 10 {'epoch': 10, 'loss': 0.3120918584977343, 'val_miou': 0.42547346625097704, 'epoch_minutes': 2.4743004883329074}
+[ENTRENANDO] B_mobile (DeepLabV3Plus, mobilenet_v2)
+Dataset train: 367 imagenes, 183 lotes, drop_last=True
+Dataset val: 101 imagenes, 51 lotes, drop_last=False
+B_mobile 1 {'epoch': 1, 'loss': 0.8156170154529843, 'val_miou': 0.25419058143823126, 'epoch_minutes': 1.7037535066667866}
+B_mobile 2 {'epoch': 2, 'loss': 0.6008338524344189, 'val_miou': 0.33443880236961826, 'epoch_minutes': 1.6920510933336723}
+B_mobile 3 {'epoch': 3, 'loss': 0.5230134365662851, 'val_miou': 0.36725361959133807, 'epoch_minutes': 1.7205492500002342}
+B_mobile 4 {'epoch': 4, 'loss': 0.4773118697880396, 'val_miou': 0.3985403561864642, 'epoch_minutes': 1.7238637183327228}
+B_mobile 5 {'epoch': 5, 'loss': 0.4418024630820165, 'val_miou': 0.4425110096155552, 'epoch_minutes': 1.69272399499993}
+B_mobile 6 {'epoch': 6, 'loss': 0.39552294108711306, 'val_miou': 0.41924303901700577, 'epoch_minutes': 1.6858616350005227}
+B_mobile 7 {'epoch': 7, 'loss': 0.38373723015433453, 'val_miou': 0.44669889719506506, 'epoch_minutes': 1.701575035000375}
+B_mobile 8 {'epoch': 8, 'loss': 0.3607193281253179, 'val_miou': 0.41214026545701565, 'epoch_minutes': 1.6949287216664137}
+B_mobile 9 {'epoch': 9, 'loss': 0.34257350007041554, 'val_miou': 0.4499526434094461, 'epoch_minutes': 1.7022614149997632}
+B_mobile 10 {'epoch': 10, 'loss': 0.3179286016466839, 'val_miou': 0.46498373141662097, 'epoch_minutes': 1.718414196666951}
+[ENTRENANDO] B_resnet34 (DeepLabV3Plus, resnet34)
+Dataset train: 367 imagenes, 183 lotes, drop_last=True
+Dataset val: 101 imagenes, 51 lotes, drop_last=False
+B_resnet34 1 {'epoch': 1, 'loss': 0.8028642654093237, 'val_miou': 0.18585176299225276, 'epoch_minutes': 3.8076030016663327}
+B_resnet34 2 {'epoch': 2, 'loss': 0.6095917838844446, 'val_miou': 0.2800398391972671, 'epoch_minutes': 3.8074906066661547}
+B_resnet34 3 {'epoch': 3, 'loss': 0.544023290683663, 'val_miou': 0.272940232990214, 'epoch_minutes': 3.8220431699999606}
+B_resnet34 4 {'epoch': 4, 'loss': 0.5028451897733198, 'val_miou': 0.3589067609163339, 'epoch_minutes': 3.901559796666455}
+B_resnet34 5 {'epoch': 5, 'loss': 0.45903335422114594, 'val_miou': 0.3850101184230994, 'epoch_minutes': 3.9678907616665433}
+B_resnet34 6 {'epoch': 6, 'loss': 0.4275459798633075, 'val_miou': 0.4015331426616084, 'epoch_minutes': 3.745527188333411}
+B_resnet34 7 {'epoch': 7, 'loss': 0.39628608272375304, 'val_miou': 0.4200319805190081, 'epoch_minutes': 3.7167211016669173}
+B_resnet34 8 {'epoch': 8, 'loss': 0.39310701834699496, 'val_miou': 0.4513048387304701, 'epoch_minutes': 3.7530028833328593}
+B_resnet34 9 {'epoch': 9, 'loss': 0.3579222182107102, 'val_miou': 0.39436510371299244, 'epoch_minutes': 3.708944425000421}
+B_resnet34 10 {'epoch': 10, 'loss': 0.3330392985721755, 'val_miou': 0.44849600509484194, 'epoch_minutes': 3.7170660366663166}
+[ENTRENANDO] C_weighted (DeepLabV3Plus, resnet18)
+Dataset train: 367 imagenes, 183 lotes, drop_last=True
+Dataset val: 101 imagenes, 51 lotes, drop_last=False
+C_weighted 1 {'epoch': 1, 'loss': 1.1357170170773574, 'val_miou': 0.42085132734900377, 'epoch_minutes': 2.4141789283341497}
+C_weighted 2 {'epoch': 2, 'loss': 0.9168122834195205, 'val_miou': 0.353638655811492, 'epoch_minutes': 2.421495376667008}
+C_weighted 3 {'epoch': 3, 'loss': 0.7981861635961168, 'val_miou': 0.29874477099433566, 'epoch_minutes': 2.408520313333914}
+C_weighted 4 {'epoch': 4, 'loss': 0.7334581629826071, 'val_miou': 0.22361190681023774, 'epoch_minutes': 2.474893888333463}
+C_weighted 6 {'epoch': 6, 'loss': 0.6467537277383231, 'val_miou': 0.35390529099408813, 'epoch_minutes': 2.404789301666703}
+C_weighted 7 {'epoch': 7, 'loss': 0.6083516401997029, 'val_miou': 0.4911104959954768, 'epoch_minutes': 2.3562474966670077}
+C_weighted 8 {'epoch': 8, 'loss': 0.5505262849435129, 'val_miou': 0.5225965706358785, 'epoch_minutes': 2.5167461916668494}
+C_weighted 9 {'epoch': 9, 'loss': 0.5155556602556197, 'val_miou': 0.494147732985752, 'epoch_minutes': 2.4047441599997303}
+C_weighted 10 {'epoch': 10, 'loss': 0.5059857264242537, 'val_miou': 0.5579824298886956, 'epoch_minutes': 2.3626796916670476}
+Dataset test: 233 imagenes, 117 lotes, drop_last=False
+Dataset test: 233 imagenes, 117 lotes, drop_last=False
+Dataset test: 233 imagenes, 117 lotes, drop_last=False
+Dataset test: 233 imagenes, 117 lotes, drop_last=False
+Dataset test: 233 imagenes, 117 lotes, drop_last=False
+Dataset test: 233 imagenes, 117 lotes, drop_last=False
+Dataset test: 233 imagenes, 117 lotes, drop_last=False
+Dataset test: 233 imagenes, 117 lotes, drop_last=False
+Dataset test: 233 imagenes, 117 lotes, drop_last=False
+Listo. Resultados: C:\Users\Roberto.Cardenas\OneDrive - AUO Mobility Solutions Corporation\Documents\MCD\resultados_actividad9
+PS C:\Users\Roberto.Cardenas\OneDrive - AUO Mobility Solutions Corporation\Documents\MCD> 
+PS C:\Users\Roberto.Cardenas\OneDrive - AUO Mobility Solutions Corporation\Documents\MCD> 

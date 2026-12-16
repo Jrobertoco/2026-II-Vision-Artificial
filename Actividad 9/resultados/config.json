@@ -1,0 +1,14 @@
+{
+  "root": "C:\\Users\\Roberto.Cardenas\\OneDrive - AUO Mobility Solutions Corporation\\Documents\\MCD\\vision\\Sesion 9\\CamVid",
+  "size": [
+    352,
+    256
+  ],
+  "epochs": 10,
+  "batch": 2,
+  "lr": 0.001,
+  "seed": 42,
+  "torch": "2.11.0+cpu",
+  "smp": "0.6.0",
+  "pretrained": false
+}
